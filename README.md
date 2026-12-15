@@ -2,6 +2,7 @@ Download the apps in your distribution:-
 Package names, installation commands and system paths may vary between distributions.
 Some utilities may require additional configuration depending on the target system.
 Rofi for app launcher (Power menu not available)
+
 Applications and Dependencies:-
 This i3WM configuration uses the following applications and utilities.
 
