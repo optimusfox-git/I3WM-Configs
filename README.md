@@ -1,3 +1,5 @@
+Note:- No releases, only zip the code configs at code option then download zip
+
 Download the apps in your distribution:-
 Package names, installation commands and system paths may vary between distributions.
 Some utilities may require additional configuration depending on the target system.
